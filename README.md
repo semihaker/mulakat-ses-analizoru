@@ -1,3 +1,6 @@
+<img width="1593" height="925" alt="q" src="https://github.com/user-attachments/assets/10f4e2ff-b372-445b-9ec5-34fe55b6fcfb" />
+
+
 # Mülakat Ses Analizörü
 
 Mülakat Ses Analizörü, insan kaynakları değerlendirme süreçlerinde adayların mülakat sırasındaki ses dalgalanmalarını (dB) ve konuşma temposunu (hece/saniye) gerçek zamanlı olarak ölçümleyen, Psylabs davranışsal analiz standartlarına uygun olarak tasarlanmış bir psikometrik değerlendirme aracıdır.
